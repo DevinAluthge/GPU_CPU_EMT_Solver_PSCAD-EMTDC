@@ -1,0 +1,50 @@
+<workspace name="CombinedParts" version="5.1.0" crc="30463110">
+  <projects>
+    <project type="project" name="ieee_39_bus_SM" filepath=".\ieee_39_bus_SM.pscx" open="true" />
+  </projects>
+  <simulations>
+    <simulation name="default" dependson="None" id="1776382091" classid="SimulationSet">
+      <paramlist name="Default">
+        <param name="enabled" value="true" />
+        <param name="pmr_enabled" value="false" />
+        <param name="ammunition" value="1" />
+        <param name="volley" value="1" />
+        <param name="on_crash" value="false" />
+        <param name="before_run" value="" />
+        <param name="before_block" value="true" />
+        <param name="after_run" value="" />
+        <param name="after_block" value="true" />
+      </paramlist>
+      <task namespace="ieee_39_bus_SM" classid="SimulationTask" id="2109888532" order="0" pmr="false" volley="1" ammunition="1" rank_snap="false" clean="false">
+        <paramlist name="Options">
+          <param name="simulationset" value="" />
+          <param name="namespace" value="ieee_39_bus_SM" />
+          <param name="name" value="" />
+          <param name="ammunition" value="1" />
+          <param name="volley" value="1" />
+          <param name="affinity_type" value="1" />
+          <param name="affinity" value="1" />
+          <param name="rank_snap" value="false" />
+          <param name="substitutions" value="" />
+          <param name="clean" value="false" />
+        </paramlist>
+      </task>
+      <extern id="1288804660" classid="ExternalTask">
+        <paramlist name="Options">
+          <param name="name" value="CoSimulation" />
+          <param name="path" value="C:\Msc work\Research Work\39bus\Seperation 09.10.2025\For VS\Partial\x64\Debug\Partial.exe" />
+          <param name="args" value="&quot;C:\Msc work\Research Work\39bus\Seperation 09.10.2025\For VS\Partial\x64\Debug\CombinedParts.temp\cosim_40001.cfg&quot; &quot;10&quot;" />
+          <param name="platform" value="1" />
+        </paramlist>
+      </extern>
+    </simulation>
+  </simulations>
+  <pmr />
+  <messagegrid expanded="">
+    <column name="Icon" />
+    <column name="Id" />
+    <column name="Component" />
+    <column name="Namespace" />
+    <column name="Description" />
+  </messagegrid>
+</workspace>
